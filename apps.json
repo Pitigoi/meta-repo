@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 1,
+    "count": 2,
     "maxPage": 1,
-    "itemsTotal": 1,
+    "itemsTotal": 2,
     "prevUrl": null,
     "nextUrl": null
   },
@@ -28,7 +28,34 @@
         "ipkSize": 5459888,
         "ipkHash": {
           "sha256": "e41b6a5df8912a5376a3e332d3c95824600ff3405b9450d8940cea6bf3564899"
+        },
+        "apkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.408/bolli-youtube.apk",
+        "apkSize": 6629786,
+        "apkHash": {
+          "sha256": "de57d12b594c83a7d7700ec24f759ff84da73c87dfe12f5b429a2e5cde20441c"
         }
+      }
+    },
+    {
+      "id": "com.limelight.webos",
+      "title": "Moonlight",
+      "iconUri": "https://raw.githubusercontent.com/mariotaku/moonlight-tv/main/deploy/webos/icon_large.png",
+      "shortDescription": "Open Source NVIDIA GameStream Client.",
+      "pool": "main",
+      "manifest": {
+        "id": "com.limelight.webos",
+        "version": "1.6.36",
+        "type": "native",
+        "title": "Moonlight",
+        "appDescription": "Open Source NVIDIA GameStream Client",
+        "iconUri": "https://github.com/mariotaku/moonlight-tv/raw/main/deploy/webos/icon.png",
+        "sourceUrl": "https://github.com/mariotaku/moonlight-tv",
+        "ipkUrl": "com.limelight.webos_1.6.36_arm.ipk",
+        "ipkHash": {
+          "sha256": "74d9788be634b57fed0591e7e82c9e3d8856dc46d14d29998a481724299d8824"
+        },
+        "ipkSize": 1508072,
+        "installedSize": 4300994
       }
     }
   ]
