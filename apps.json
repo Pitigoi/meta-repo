@@ -41,7 +41,7 @@
       "title": "Moonlight",
       "iconUri": "https://raw.githubusercontent.com/mariotaku/moonlight-tv/main/deploy/webos/icon_large.png",
       "shortDescription": "Open Source NVIDIA GameStream Client.",
-      "fullDescription": "test",
+      "fullDescriptionUrl": "https://repo.webosbrew.org/api/apps/com.limelight.webos/full_description.html",
       "pool": "main",
       "manifest": {
         "id": "com.limelight.webos",
