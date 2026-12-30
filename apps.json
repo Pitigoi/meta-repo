@@ -34,7 +34,7 @@
             "iconUri": "https://repo.webosbrew.org/apps/icons/com.limelight.webos.png",
             "manifest": {
                 "id": "com.limelight.webos",
-                "version": "1.6.37-e2086645",
+                "version": "1.6.37",
                 "type": "native",
                 "title": "Moonlight",
                 "iconUri": "https://repo.webosbrew.org/apps/icons/com.limelight.webos.png",
