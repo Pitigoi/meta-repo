@@ -62,7 +62,7 @@
                 "rootRequired": false,
                 "ipkUrl": "https://raw.githubusercontent.com/Pitigoi/meta-repo/refs/heads/main/org.jellyfin.webos_1.2.2_all.ipk",
                 "ipkHash": {
-                    "sha256": "d3139283d899b41b8e45b9d57b2544afaa6b3dbdab3e00a69b3c95c8b982b63e"
+                    "sha256": "4e3d0d610588a4f97b5005c2d681cb693868f1889310fe3fc943184efd631681"
                 },
                 "ipkSize": 164208
             },
