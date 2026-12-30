@@ -54,7 +54,7 @@
             "iconUri": "https://repo.webosbrew.org/apps/icons/org.jellyfin.webos.png",
             "manifest": {
                 "id": "org.jellyfin.webos",
-                "version": "1.2.2",
+                "version": "1.2.3",
                 "type": "web",
                 "title": "Jellyfin",
                 "iconUri": "https://repo.webosbrew.org/apps/icons/org.jellyfin.webos.png",
