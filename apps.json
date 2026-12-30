@@ -24,11 +24,6 @@
                 "ipkSize": 5459888,
                 "ipkHash": {
                     "sha256": "e41b6a5df8912a5376a3e332d3c95824600ff3405b9450d8940cea6bf3564899"
-                },
-                "apkUrl": "https://github.com/aktiwers/bolli-youtube/releases/download/v0.1.408/bolli-youtube.apk",
-                "apkSize": 6629786,
-                "apkHash": {
-                    "sha256": "de57d12b594c83a7d7700ec24f759ff84da73c87dfe12f5b429a2e5cde20441c"
                 }
             },
             "fullDescriptionUrl": "https://aktiwers.github.io/bolli-homebrew/descriptions/org.bolli.youtube.html"
@@ -39,17 +34,16 @@
             "iconUri": "https://repo.webosbrew.org/apps/icons/com.limelight.webos.png",
             "manifest": {
                 "id": "com.limelight.webos",
-                "version": "1.6.36",
+                "version": "1.6.37-e2086645",
                 "type": "native",
                 "title": "Moonlight",
                 "iconUri": "https://repo.webosbrew.org/apps/icons/com.limelight.webos.png",
                 "sourceUrl": "https://github.com/mariotaku/moonlight-tv",
-                "ipkUrl": "https://github.com/mariotaku/moonlight-tv/releases/download/v1.6.36/com.limelight.webos_1.6.36_arm.ipk",
+                "ipkUrl": "https://raw.githubusercontent.com/Pitigoi/meta-repo/refs/heads/main/com.limelight.webos_1.6.37-e2086645_arm.ipk",
                 "ipkHash": {
-                    "sha256": "74d9788be634b57fed0591e7e82c9e3d8856dc46d14d29998a481724299d8824"
+                    "sha256": "2ec9b6f572e51aa10c0d052a35c991a70b78579e501966aa16cab96f958fd47b"
                 },
-                "ipkSize": 1508072,
-                "installedSize": 4300994
+                "ipkSize": 4086766
             },
             "fullDescriptionUrl": "https://repo.webosbrew.org/api/apps/com.limelight.webos/full_description.html"
         },
