@@ -62,9 +62,9 @@
                 "rootRequired": false,
                 "ipkUrl": "https://github.com/jellyfin/jellyfin-webos/releases/download/v1.2.2/org.jellyfin.webos_1.2.2_all.ipk",
                 "ipkHash": {
-                    "sha256": "10127a8d0c41af1272ca932b81a34006672aa5de5320f0a3578fbca673490005"
+                    "sha256": "4e3d0d610588a4f97b5005c2d681cb693868f1889310fe3fc943184efd631681"
                 },
-                "ipkSize": 161556
+                "ipkSize": 164208
             },
             "fullDescriptionUrl": "https://repo.webosbrew.org/api/apps/org.jellyfin.webos/full_description.html"
         }
