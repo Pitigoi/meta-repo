@@ -60,7 +60,7 @@
                 "iconUri": "https://repo.webosbrew.org/apps/icons/org.jellyfin.webos.png",
                 "sourceUrl": "https://github.com/jellyfin/jellyfin-webos",
                 "rootRequired": false,
-                "ipkUrl": "https://github.com/jellyfin/jellyfin-webos/releases/download/v1.2.2/org.jellyfin.webos_1.2.2_all.ipk",
+                "ipkUrl": "https://raw.githubusercontent.com/Pitigoi/meta-repo/refs/heads/main/org.jellyfin.webos_1.2.2_all.ipk",
                 "ipkHash": {
                     "sha256": "4e3d0d610588a4f97b5005c2d681cb693868f1889310fe3fc943184efd631681"
                 },
